@@ -245,7 +245,7 @@ async fn tokens_must_be_signed_and_current() {
         jsonwebtoken::encode(
             &Header::new(Algorithm::HS256),
             &json!({ "exp": now() + 3600 }),
-            &EncodingKey::from_secret(PUBLIC_KEY.as_bytes()),
+            &EncodingKey::from_secret(PUBLIC_KEY.as_bytes()).unwrap(),
         )
         .unwrap(),
     )
