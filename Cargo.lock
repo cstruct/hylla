@@ -105,9 +105,9 @@ dependencies = [
 
 [[package]]
 name = "anyhow"
-version = "1.0.104"
+version = "1.0.105"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "argon2"
@@ -1868,9 +1868,9 @@ dependencies = [
 
 [[package]]
 name = "hyper"
-version = "1.12.0"
+version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2c3e324da4c95177d6291d4c8730197c0d1822f8a9766814a4a44fa5ab797c9c"
+checksum = "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3"
 dependencies = [
  "atomic-waker",
  "bytes",
@@ -2248,9 +2248,9 @@ dependencies = [
 
 [[package]]
 name = "konklav-authz"
-version = "1.8.0"
+version = "1.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "569e0e12accb3bf44ffc3e5cb16a8cda4706d6f63d76a8252145f32d3bb41c0c"
+checksum = "432d1247d2acae2462bd57a1b2c1e58451830562f114c5ac74f19b16845e5496"
 dependencies = [
  "konklav-core",
  "konklav-token",
@@ -2260,9 +2260,9 @@ dependencies = [
 
 [[package]]
 name = "konklav-core"
-version = "1.8.0"
+version = "1.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5cce24153df4388725e522b10ebca12e02eed22c7b972cb0090ff4a5b34b115a"
+checksum = "b5ff2391dd6b4d16c3aa232c9c9e77088a16a5ff286a314ca7a8e67f13f57157"
 dependencies = [
  "serde",
  "serde_json",
@@ -2271,9 +2271,9 @@ dependencies = [
 
 [[package]]
 name = "konklav-relying"
-version = "1.8.0"
+version = "1.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "87596fbab509471831bfed286997dea6d6036fd1985e556cfb52a6eecacc31d4"
+checksum = "a6d00078e73d112d0a6c0896a80efa9b13232793ea1fd199135459f6a1841173"
 dependencies = [
  "hmac",
  "konklav-authz",
@@ -2286,9 +2286,9 @@ dependencies = [
 
 [[package]]
 name = "konklav-relying-client"
-version = "1.8.0"
+version = "1.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9af808d687fdea8c7037d3c043b36a713d0117af94c4abe3106ca7404653390f"
+checksum = "adba117ff7bb443910ae36dab10f5af5918d27611ba297d8bd474b8edd35aaf2"
 dependencies = [
  "futures-util",
  "getrandom 0.4.3",
@@ -2308,9 +2308,9 @@ dependencies = [
 
 [[package]]
 name = "konklav-token"
-version = "1.8.0"
+version = "1.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1d1cf9e02350c7b5172049311889263df8738896c302372886247ba5020b627e"
+checksum = "35419a92fa313b3dabd9d19f8513c57b59ddc03dc4ce742e6d6634deb83230ed"
 dependencies = [
  "base64 0.23.1",
  "ed25519-dalek",
