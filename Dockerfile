@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Keep the Rust version in sync with mise.toml.
-FROM rust:1.100.0-bookworm@sha256:ade39a710ef85f3506cffcfec3e8a24ba090badef1dff2fb798f71d878833fea AS chef
+FROM rust:1.100.0-bookworm@sha256:75d26c23c24cc6ea1cdabf0714a6bff8fd7bf3248716043fd7ae86dac7f41b94 AS chef
 RUN cargo install cargo-chef --locked --version 0.1.78
 # For the control plane UI's hydration bundle. Keep wasm-bindgen in sync with mise.toml.
 RUN rustup target add wasm32-unknown-unknown \
